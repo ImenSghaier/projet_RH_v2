@@ -210,3 +210,37 @@ def par_trimestre():
         })
 
     return jsonify(data), 200
+    # ─────────────────────────────────────────
+# GET /api/kpi/employes-liste
+# Liste détaillée de tous les employés
+# ─────────────────────────────────────────
+@kpi_bp.route('/employes-liste', methods=['GET'])
+@jwt_required()
+def employes_liste():
+    resultats = db.session.query(
+        DimEmploye.age,
+        DimEmploye.genre,
+        DimEmploye.anciennete,
+        DimDepartement.nom_departement,
+        DimDepartement.job_role,
+        DimPerformance.satisfaction_emploi,
+        FaitsRH.salaire_mensuel,
+        FaitsRH.taux_turnover,
+    ).join(FaitsRH, FaitsRH.id_employe == DimEmploye.id_employe
+    ).join(DimDepartement, FaitsRH.id_departement == DimDepartement.id_departement
+    ).join(DimPerformance, FaitsRH.id_performance == DimPerformance.id_performance
+    ).all()
+
+    data = []
+    for r in resultats:
+        data.append({
+            'age'         : r.age,
+            'genre'       : r.genre,
+            'anciennete'  : r.anciennete,
+            'departement' : r.nom_departement,
+            'poste'       : r.job_role,
+            'satisfaction': r.satisfaction_emploi,
+            'salaire'     : round(r.salaire_mensuel, 0),
+            'turnover'    : int(r.taux_turnover),
+        })
+    return jsonify(data), 200

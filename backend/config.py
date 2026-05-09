@@ -1,8 +1,11 @@
 import os
+from urllib.parse import quote_plus
+
+password = quote_plus('postgres')
 
 class Config:
     # PostgreSQL
-    SQLALCHEMY_DATABASE_URI = 'postgresql://postgres:imen.1234@localhost:5432/rh_datamart'
+    SQLALCHEMY_DATABASE_URI = f'postgresql://postgres:{password}@localhost:5432/rh_datamart'
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
     # Clé secrète JWT

@@ -17,3 +17,533 @@
 2026-05-02 22:40:52,683 - INFO -  * Restarting with stat
 2026-05-02 22:40:59,466 - WARNING -  * Debugger is active!
 2026-05-02 22:40:59,473 - INFO -  * Debugger PIN: 133-844-436
+2026-05-06 11:19:53,073 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-06 11:19:53,074 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-06 11:19:53,077 - INFO -  * Restarting with stat
+2026-05-06 11:19:56,330 - WARNING -  * Debugger is active!
+2026-05-06 11:19:56,333 - INFO -  * Debugger PIN: 419-580-781
+2026-05-06 11:28:18,435 - INFO - === EXTRACT : début ===
+2026-05-06 11:28:18,488 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-06 11:28:18,489 - INFO - === TRANSFORM : début ===
+2026-05-06 11:28:18,502 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-06 11:28:18,502 - INFO - === LOAD : début ===
+2026-05-06 11:28:20,801 - INFO - Load OK
+2026-05-06 11:28:20,802 - INFO - Pipeline ETL complet OK
+2026-05-06 11:29:36,105 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:29:36,451 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:29:36,488 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:29:36,496 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:29:36,501 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:29:36,514 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:29:36,522 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:29:36,527 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:29:36,543 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:29:36,546 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:29:36,573 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:29:36,631 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:29:36,663 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:29:36,712 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:29:36,712 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:29:36,713 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:29:36,732 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:29:36,740 - INFO - 127.0.0.1 - - [06/May/2026 11:29:36] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:40:03,334 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:40:03,337 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:40:03,339 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:40:03,344 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:40:03,351 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:40:03,355 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:40:03,358 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:40:03,363 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:40:03,380 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:40:03,386 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:40:03,392 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:40:03,445 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:40:03,467 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:40:03,468 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:40:03,506 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:40:03,509 - INFO - 127.0.0.1 - - [06/May/2026 11:40:03] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:41:40,242 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:41:40,574 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:41:40,590 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:41:40,594 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:41:40,603 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:41:40,605 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:41:40,608 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:41:40,612 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:41:40,617 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:41:40,629 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:41:40,632 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:41:40,632 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:41:40,667 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:41:40,668 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:41:40,685 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:41:40,689 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:41:40,782 - INFO - 127.0.0.1 - - [06/May/2026 11:41:40] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:55:33,367 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:55:33,696 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:55:33,718 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:55:33,722 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:55:33,725 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:55:33,727 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:55:33,734 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:55:33,738 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:55:33,742 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:55:33,745 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:55:33,762 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:55:33,762 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:55:33,766 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:55:33,790 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:55:33,794 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:55:33,814 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:55:33,814 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:55:33,852 - INFO - 127.0.0.1 - - [06/May/2026 11:55:33] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:58:12,866 - INFO - 127.0.0.1 - - [06/May/2026 11:58:12] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:58:13,198 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-06 11:58:13,227 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:58:13,235 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:58:13,237 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:58:13,242 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:58:13,246 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 11:58:13,252 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:58:13,256 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:58:13,259 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:58:13,262 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:58:13,271 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 11:58:13,284 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:58:13,285 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:58:13,284 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:58:13,312 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 11:58:13,315 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 11:58:13,320 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 11:58:13,336 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 11:58:13,342 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 11:58:13,387 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 11:58:13,411 - INFO - 127.0.0.1 - - [06/May/2026 11:58:13] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 12:03:21,457 - INFO -  * Detected change in 'C:\\Users\\lenovo\\Desktop\\projet_RH_v2\\backend\\routes\\kpi.py', reloading
+2026-05-06 12:03:22,003 - INFO -  * Restarting with stat
+2026-05-06 12:03:26,994 - WARNING -  * Debugger is active!
+2026-05-06 12:03:26,998 - INFO -  * Debugger PIN: 419-580-781
+2026-05-06 12:08:15,590 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-06 12:08:15,925 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-06 12:08:15,942 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 12:08:15,947 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 12:08:15,950 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 12:08:15,953 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 12:08:15,957 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 12:08:15,960 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 12:08:15,966 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 12:08:15,980 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 12:08:15,985 - INFO - 127.0.0.1 - - [06/May/2026 12:08:15] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 12:08:16,005 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 12:08:16,026 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 12:08:16,052 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 12:08:16,084 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 12:08:16,100 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 12:08:16,103 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 12:08:16,116 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 12:08:16,133 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 12:08:16,134 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 12:08:16,171 - INFO - 127.0.0.1 - - [06/May/2026 12:08:16] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 12:08:24,172 - INFO - 127.0.0.1 - - [06/May/2026 12:08:24] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 12:08:24,175 - INFO - 127.0.0.1 - - [06/May/2026 12:08:24] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 12:08:24,222 - INFO - 127.0.0.1 - - [06/May/2026 12:08:24] "GET /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 12:08:24,263 - INFO - 127.0.0.1 - - [06/May/2026 12:08:24] "GET /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 12:08:38,162 - INFO - 127.0.0.1 - - [06/May/2026 12:08:38] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 12:08:38,164 - INFO - 127.0.0.1 - - [06/May/2026 12:08:38] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 12:08:40,599 - INFO - 127.0.0.1 - - [06/May/2026 12:08:40] "OPTIONS /api/etl/run HTTP/1.1" 200 -
+2026-05-06 12:08:40,611 - INFO - === EXTRACT : début ===
+2026-05-06 12:08:40,654 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-06 12:08:40,655 - INFO - === TRANSFORM : début ===
+2026-05-06 12:08:40,667 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-06 12:08:40,668 - INFO - === LOAD : début ===
+2026-05-06 12:08:43,036 - INFO - Load OK
+2026-05-06 12:08:43,038 - INFO - Pipeline ETL complet OK
+2026-05-06 12:08:43,038 - INFO - 127.0.0.1 - - [06/May/2026 12:08:43] "POST /api/etl/run HTTP/1.1" 200 -
+2026-05-06 12:08:43,044 - INFO - 127.0.0.1 - - [06/May/2026 12:08:43] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 23:27:14,565 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-06 23:27:14,566 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-06 23:27:14,568 - INFO -  * Restarting with stat
+2026-05-06 23:27:18,956 - WARNING -  * Debugger is active!
+2026-05-06 23:27:18,960 - INFO -  * Debugger PIN: 419-580-781
+2026-05-06 23:28:01,950 - INFO - 127.0.0.1 - - [06/May/2026 23:28:01] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:28:01,963 - INFO - 127.0.0.1 - - [06/May/2026 23:28:01] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:28:01,989 - INFO - 127.0.0.1 - - [06/May/2026 23:28:01] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:28:02,002 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:28:02,016 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:28:02,085 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:28:02,165 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:28:02,207 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:28:02,229 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:28:02,286 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:28:02,361 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,363 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,364 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,364 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,386 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,399 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,417 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,425 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,434 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:28:02,439 - INFO - 127.0.0.1 - - [06/May/2026 23:28:02] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:28:22,659 - INFO - 127.0.0.1 - - [06/May/2026 23:28:22] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:28:22,662 - INFO - 127.0.0.1 - - [06/May/2026 23:28:22] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:28:22,669 - INFO - 127.0.0.1 - - [06/May/2026 23:28:22] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-06 23:28:22,674 - INFO - 127.0.0.1 - - [06/May/2026 23:28:22] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-06 23:34:42,306 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-06 23:34:42,306 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-06 23:34:42,308 - INFO -  * Restarting with stat
+2026-05-06 23:34:47,465 - WARNING -  * Debugger is active!
+2026-05-06 23:34:47,469 - INFO -  * Debugger PIN: 419-580-781
+2026-05-06 23:35:23,115 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:35:23,118 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:35:23,123 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:35:23,136 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:35:23,137 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,140 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:35:23,138 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,149 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,163 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:35:23,167 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:35:23,172 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,177 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,181 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,190 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,196 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,201 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:35:23,206 - INFO - 127.0.0.1 - - [06/May/2026 23:35:23] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:35:33,984 - INFO - 127.0.0.1 - - [06/May/2026 23:35:33] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:35:33,986 - INFO - 127.0.0.1 - - [06/May/2026 23:35:33] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:35:33,990 - INFO - 127.0.0.1 - - [06/May/2026 23:35:33] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-06 23:35:34,002 - INFO - 127.0.0.1 - - [06/May/2026 23:35:34] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-06 23:37:09,573 - INFO - === EXTRACT : début ===
+2026-05-06 23:37:09,630 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-06 23:37:09,631 - INFO - === TRANSFORM : début ===
+2026-05-06 23:37:09,643 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-06 23:37:09,643 - INFO - === LOAD : début ===
+2026-05-06 23:37:12,311 - INFO - Load OK
+2026-05-06 23:37:12,312 - INFO - Pipeline ETL complet OK
+2026-05-06 23:37:49,643 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:37:49,650 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:37:49,670 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:37:49,685 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:37:49,699 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:37:49,706 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:37:49,709 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:37:49,722 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,728 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:37:49,744 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:37:49,747 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,759 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,767 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,781 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,787 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,798 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,801 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,809 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:37:49,824 - INFO - 127.0.0.1 - - [06/May/2026 23:37:49] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:37:54,086 - INFO - 127.0.0.1 - - [06/May/2026 23:37:54] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:37:54,090 - INFO - 127.0.0.1 - - [06/May/2026 23:37:54] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:37:54,097 - INFO - 127.0.0.1 - - [06/May/2026 23:37:54] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-06 23:37:54,104 - INFO - 127.0.0.1 - - [06/May/2026 23:37:54] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,476 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:39:22,488 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:39:22,506 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:39:22,513 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:39:22,521 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:39:22,528 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:39:22,541 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:39:22,544 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:39:22,549 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:39:22,554 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:39:22,569 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,575 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,590 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,593 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,602 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,615 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,625 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,634 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,653 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-06 23:39:22,660 - INFO - 127.0.0.1 - - [06/May/2026 23:39:22] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-06 23:39:27,172 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-06 23:39:27,498 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-06 23:39:27,537 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:39:27,588 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:39:27,638 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:39:27,649 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:39:27,684 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:39:27,684 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:39:27,684 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:39:27,688 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:39:27,705 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:39:27,729 - INFO - 127.0.0.1 - - [06/May/2026 23:39:27] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:39:42,498 - INFO - 127.0.0.1 - - [06/May/2026 23:39:42] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:39:42,501 - INFO - 127.0.0.1 - - [06/May/2026 23:39:42] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:39:42,558 - INFO - 127.0.0.1 - - [06/May/2026 23:39:42] "GET /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:39:42,603 - INFO - 127.0.0.1 - - [06/May/2026 23:39:42] "GET /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-06 23:39:52,001 - INFO - 127.0.0.1 - - [06/May/2026 23:39:52] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 23:39:52,006 - INFO - 127.0.0.1 - - [06/May/2026 23:39:52] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 23:46:12,919 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:46:12,922 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:46:12,924 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:46:12,938 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:46:12,948 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:46:12,961 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:46:12,962 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:46:12,966 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:46:12,972 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:46:12,980 - INFO - 127.0.0.1 - - [06/May/2026 23:46:12] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:46:13,070 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:46:13,078 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:46:13,079 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:46:13,084 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:46:13,095 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:46:13,118 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-06 23:46:13,152 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-06 23:46:13,164 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-06 23:46:13,164 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-06 23:46:13,182 - INFO - 127.0.0.1 - - [06/May/2026 23:46:13] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-06 23:46:15,625 - INFO - 127.0.0.1 - - [06/May/2026 23:46:15] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 23:46:15,627 - INFO - 127.0.0.1 - - [06/May/2026 23:46:15] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 23:46:22,519 - INFO - 127.0.0.1 - - [06/May/2026 23:46:22] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-06 23:46:22,525 - INFO - 127.0.0.1 - - [06/May/2026 23:46:22] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 13:41:36,129 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-09 13:41:36,131 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-09 13:41:36,134 - INFO -  * Restarting with stat
+2026-05-09 13:41:41,412 - WARNING -  * Debugger is active!
+2026-05-09 13:41:41,415 - INFO -  * Debugger PIN: 419-580-781
+2026-05-09 13:49:32,358 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 13:49:32,362 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 13:49:32,375 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 13:49:32,400 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 13:49:32,429 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,436 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 13:49:32,437 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,430 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,438 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,462 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,477 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,495 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,706 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,905 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 13:49:32,922 - INFO - 127.0.0.1 - - [09/May/2026 13:49:32] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 13:50:01,907 - INFO - 127.0.0.1 - - [09/May/2026 13:50:01] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 13:50:01,910 - INFO - 127.0.0.1 - - [09/May/2026 13:50:01] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 13:50:01,915 - INFO - 127.0.0.1 - - [09/May/2026 13:50:01] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:50:01,928 - INFO - 127.0.0.1 - - [09/May/2026 13:50:01] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:50:06,029 - INFO - 127.0.0.1 - - [09/May/2026 13:50:06] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:50:06,036 - INFO - 127.0.0.1 - - [09/May/2026 13:50:06] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:50:07,678 - INFO - 127.0.0.1 - - [09/May/2026 13:50:07] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 13:50:07,683 - INFO - 127.0.0.1 - - [09/May/2026 13:50:07] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 13:58:12,143 - INFO - === EXTRACT : début ===
+2026-05-09 13:58:12,213 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-09 13:58:12,214 - INFO - === TRANSFORM : début ===
+2026-05-09 13:58:12,234 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-09 13:58:12,234 - INFO - === LOAD : début ===
+2026-05-09 13:58:15,421 - INFO - Load OK
+2026-05-09 13:58:15,422 - INFO - Pipeline ETL complet OK
+2026-05-09 13:58:27,561 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 13:58:27,567 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 13:58:27,573 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 13:58:27,582 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 13:58:27,589 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 13:58:27,600 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 13:58:27,604 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 13:58:27,607 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 13:58:27,615 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 13:58:27,618 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 13:58:27,625 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,637 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,648 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,652 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,669 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,670 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,686 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,689 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,700 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 13:58:27,703 - INFO - 127.0.0.1 - - [09/May/2026 13:58:27] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 13:58:31,838 - INFO - 127.0.0.1 - - [09/May/2026 13:58:31] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 13:58:31,843 - INFO - 127.0.0.1 - - [09/May/2026 13:58:31] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 13:58:31,848 - INFO - 127.0.0.1 - - [09/May/2026 13:58:31] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:58:31,852 - INFO - 127.0.0.1 - - [09/May/2026 13:58:31] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:58:34,995 - INFO - 127.0.0.1 - - [09/May/2026 13:58:34] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 13:58:34,999 - INFO - 127.0.0.1 - - [09/May/2026 13:58:34] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 13:58:43,460 - INFO - 127.0.0.1 - - [09/May/2026 13:58:43] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 13:58:43,463 - INFO - 127.0.0.1 - - [09/May/2026 13:58:43] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 13:58:43,466 - INFO - 127.0.0.1 - - [09/May/2026 13:58:43] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 13:58:43,474 - INFO - 127.0.0.1 - - [09/May/2026 13:58:43] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 14:01:33,284 - INFO - === EXTRACT : début ===
+2026-05-09 14:01:33,301 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-09 14:01:33,302 - INFO - === TRANSFORM : début ===
+2026-05-09 14:01:33,313 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-09 14:01:33,313 - INFO - === LOAD : début ===
+2026-05-09 14:01:35,928 - INFO - Load OK
+2026-05-09 14:01:35,929 - INFO - Pipeline ETL complet OK
+2026-05-09 14:01:46,952 - INFO - 127.0.0.1 - - [09/May/2026 14:01:46] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:01:46,963 - INFO - 127.0.0.1 - - [09/May/2026 14:01:46] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:01:46,976 - INFO - 127.0.0.1 - - [09/May/2026 14:01:46] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:01:46,979 - INFO - 127.0.0.1 - - [09/May/2026 14:01:46] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:01:46,991 - INFO - 127.0.0.1 - - [09/May/2026 14:01:46] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:01:46,996 - INFO - 127.0.0.1 - - [09/May/2026 14:01:46] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:01:47,006 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:01:47,012 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:01:47,016 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:01:47,019 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:01:47,026 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,034 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,044 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,049 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,059 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,067 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,079 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,082 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,091 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:01:47,096 - INFO - 127.0.0.1 - - [09/May/2026 14:01:47] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:02:58,342 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-09 14:02:58,342 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-09 14:02:58,345 - INFO -  * Restarting with stat
+2026-05-09 14:03:02,045 - WARNING -  * Debugger is active!
+2026-05-09 14:03:02,049 - INFO -  * Debugger PIN: 419-580-781
+2026-05-09 14:03:17,867 - INFO - === EXTRACT : début ===
+2026-05-09 14:03:17,884 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-09 14:03:17,885 - INFO - === TRANSFORM : début ===
+2026-05-09 14:03:17,895 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-09 14:03:17,896 - INFO - === LOAD : début ===
+2026-05-09 14:03:20,250 - INFO - Load OK
+2026-05-09 14:03:20,251 - INFO - Pipeline ETL complet OK
+2026-05-09 14:03:46,055 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:03:46,106 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:03:46,121 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:03:46,138 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:03:46,153 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:03:46,159 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:03:46,164 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:03:46,174 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:03:46,184 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:03:46,190 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:03:46,216 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,228 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,230 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,256 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,261 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,287 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,295 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,302 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,306 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:03:46,319 - INFO - 127.0.0.1 - - [09/May/2026 14:03:46] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:03:56,218 - INFO - 127.0.0.1 - - [09/May/2026 14:03:56] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:03:56,220 - INFO - 127.0.0.1 - - [09/May/2026 14:03:56] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:03:56,229 - INFO - 127.0.0.1 - - [09/May/2026 14:03:56] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 14:03:56,238 - INFO - 127.0.0.1 - - [09/May/2026 14:03:56] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,249 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:04:38,265 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:04:38,275 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:04:38,281 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:04:38,288 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:04:38,299 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:04:38,312 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:04:38,319 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:04:38,326 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:04:38,366 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:04:38,369 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,391 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,395 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,407 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,411 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,418 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,427 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,432 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,439 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:04:38,442 - INFO - 127.0.0.1 - - [09/May/2026 14:04:38] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:04:43,187 - INFO - 127.0.0.1 - - [09/May/2026 14:04:43] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:04:43,189 - INFO - 127.0.0.1 - - [09/May/2026 14:04:43] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:04:43,194 - INFO - 127.0.0.1 - - [09/May/2026 14:04:43] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 14:04:43,203 - INFO - 127.0.0.1 - - [09/May/2026 14:04:43] "[31m[1mGET /api/kpi/employes-liste HTTP/1.1[0m" 401 -
+2026-05-09 14:11:21,694 - INFO - 127.0.0.1 - - [09/May/2026 14:11:21] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-09 14:11:22,198 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-09 14:11:22,225 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:11:22,228 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:11:22,234 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:11:22,239 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:11:22,243 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:11:22,247 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:11:22,250 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:11:22,254 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:11:22,260 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:11:22,263 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:11:22,362 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:11:22,428 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:11:22,429 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:11:22,449 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:11:22,479 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:11:22,480 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:11:22,484 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:11:22,492 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:11:22,526 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:11:22,526 - INFO - 127.0.0.1 - - [09/May/2026 14:11:22] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:11:32,031 - INFO - 127.0.0.1 - - [09/May/2026 14:11:32] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:11:32,033 - INFO - 127.0.0.1 - - [09/May/2026 14:11:32] "OPTIONS /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:11:32,087 - INFO - 127.0.0.1 - - [09/May/2026 14:11:32] "GET /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:11:32,127 - INFO - 127.0.0.1 - - [09/May/2026 14:11:32] "GET /api/kpi/employes-liste HTTP/1.1" 200 -
+2026-05-09 14:11:37,397 - INFO - 127.0.0.1 - - [09/May/2026 14:11:37] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 14:11:37,402 - INFO - 127.0.0.1 - - [09/May/2026 14:11:37] "[33mOPTIONS /api/prevision HTTP/1.1[0m" 404 -
+2026-05-09 14:27:04,560 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:27:04,563 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:27:04,576 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:27:04,585 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:27:04,589 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:27:04,596 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:27:04,611 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:27:04,616 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:27:04,624 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:27:04,627 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:27:04,632 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,635 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,653 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,663 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,676 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,685 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/summary HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,699 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/departement HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,700 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/trimestre HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,710 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/employe HTTP/1.1[0m" 401 -
+2026-05-09 14:27:04,716 - INFO - 127.0.0.1 - - [09/May/2026 14:27:04] "[31m[1mGET /api/kpi/performance HTTP/1.1[0m" 401 -
+2026-05-09 14:27:18,336 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/auth/login HTTP/1.1" 200 -
+2026-05-09 14:27:18,681 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "POST /api/auth/login HTTP/1.1" 200 -
+2026-05-09 14:27:18,695 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:27:18,697 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:27:18,699 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:27:18,707 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:27:18,712 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:27:18,721 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:27:18,725 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:27:18,735 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:27:18,740 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:27:18,741 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:27:18,747 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "OPTIONS /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:27:18,750 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:27:18,813 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:27:18,817 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:27:18,830 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/departement HTTP/1.1" 200 -
+2026-05-09 14:27:18,831 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/summary HTTP/1.1" 200 -
+2026-05-09 14:27:18,854 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/trimestre HTTP/1.1" 200 -
+2026-05-09 14:27:18,877 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/employe HTTP/1.1" 200 -
+2026-05-09 14:27:18,889 - INFO - 127.0.0.1 - - [09/May/2026 14:27:18] "GET /api/kpi/performance HTTP/1.1" 200 -
+2026-05-09 14:40:17,984 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-09 14:40:17,984 - INFO - [33mPress CTRL+C to quit[0m
+2026-05-09 14:40:17,990 - INFO -  * Restarting with stat
+2026-05-09 14:40:22,030 - WARNING -  * Debugger is active!
+2026-05-09 14:40:22,035 - INFO -  * Debugger PIN: 419-580-781
+2026-05-09 14:42:53,234 - INFO - === EXTRACT : début ===
+2026-05-09 14:42:53,289 - INFO - Extract OK \u2192 1470 employés chargés
+2026-05-09 14:42:53,290 - INFO - === TRANSFORM : début ===
+2026-05-09 14:42:53,304 - INFO - Transform OK \u2192 1470 lignes prêtes
+2026-05-09 14:42:53,305 - INFO - === LOAD : début ===
+2026-05-09 14:42:55,969 - INFO - Load OK
+2026-05-09 14:42:55,970 - INFO - Pipeline ETL complet OK
